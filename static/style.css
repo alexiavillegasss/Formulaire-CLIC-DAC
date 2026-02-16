@@ -280,9 +280,10 @@ header h1{
   max-height: 3000px;
 }
 
-.carte-img{
+.carte-img {
   display: block;
   margin: 14px auto 0;
+  width: 800px; /* ajuste la taille ici */
 }
 
 /* =========================
